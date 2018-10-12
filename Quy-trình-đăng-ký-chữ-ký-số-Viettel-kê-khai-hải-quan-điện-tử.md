@@ -24,8 +24,8 @@ Việc không phải in ấn hồ sơ, tài liệu cũng như không phải đ�
 
 Xem thêm: Chữ ký số Viettel TP.HCM
 
-
 ![](https://file.hstatic.net/1000029307/file/chu-ky-so-viettel1_7fc9c414b4e041c09aa6237e4182c35b_grande.jpg)
+
 Bước 1: Chuẩn bị hồ sơ:
 Khách hàng sẽ được nhà mạng Viettel cung cấp dịch vụ chữ ký số yêu cầu chuẩn bị hồ sơ với các loại giấy tờ cần thiết bao gồm:
 
